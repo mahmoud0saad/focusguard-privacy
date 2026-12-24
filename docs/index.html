@@ -35,7 +35,7 @@
     <h1>Privacy Policy<span class="app-name">FocusGuard</span></h1>
     <div class="meta">
       <div><strong>Effective date:</strong> December 24, 2026</div>
-      <div><strong>Last updated:</strong> December 24, 2026</div>
+      <div><strong>Last updated:</strong> December 24, 2026 (usage statistics, crash reports and support messages added)</div>
       <div><strong>App:</strong> FocusGuard (com.app.focusguard), published by Maeen Labs</div>
     </div>
   </header>
@@ -46,9 +46,12 @@
       the choices you have.</p>
 
     <div class="box">
-      <strong>In short:</strong> blocking works entirely on your phone. FocusGuard has no account, no ads, no
-      analytics and no tracking, and it does not sell or share your data. Data leaves your phone only if you
-      choose to link it with a partner's phone, and then only to that partner. Purchases go through Google Play.
+      <strong>In short:</strong> blocking works entirely on your phone. FocusGuard has no account, no ads and no
+      third-party analytics or tracking, and it does not sell your data. The app sends a small amount of
+      anonymous usage, crash and purchase information to FocusGuard's own server, tied to a random ID and
+      not to your name, email or Google account, so we can see how the app is used and fix problems (section 4).
+      Support messages you write go to the same server. Other data leaves your phone only if you link it with a
+      partner's phone, and then only to that partner. Purchases go through Google Play.
     </div>
 
     <h2 id="device">1. What stays on your phone</h2>
@@ -77,9 +80,11 @@
         start.</td></tr>
       <tr><td>Camera (partner feature only)</td><td>To scan the pairing QR code. Images are read on the device and
         never saved or sent. You can type the code instead.</td></tr>
-      <tr><td>Installed apps list</td><td>So you can pick apps to block. On your phone only, unless you link a
-        partner (see section 3).</td></tr>
-      <tr><td>Internet</td><td>Only for the partner feature and Google Play purchases.</td></tr>
+      <tr><td>Installed apps list</td><td>So you can pick apps to block. The list stays on your phone. Only the
+        package names of apps you add to a block are sent to FocusGuard's server (section 4), and the full list
+        goes to a partner only if you link one (section 3).</td></tr>
+      <tr><td>Internet</td><td>For the partner feature, Google Play purchases, and the usage statistics,
+        crash reports and support messages described in section 4.</td></tr>
     </table>
 
     <h2 id="partner">3. The optional partner feature</h2>
@@ -105,43 +110,82 @@
       Google's handling of Firebase data is described in the
       <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 
-    <h2 id="purchases">4. Purchases</h2>
+    <h2 id="server">4. Usage statistics, crash reports and support messages</h2>
+    <p>To learn how FocusGuard is used, fix crashes and answer support messages, the app sends the following
+      to FocusGuard's own server. It is linked to a random ID the app creates when it is installed (for example
+      <code>fg-3f2c…</code>) and to a short support code shown in the app; it is not linked to your name, email,
+      phone number, Google account or advertising ID.</p>
+    <ul>
+      <li><strong>Device and app information:</strong> phone maker and model, Android version, app version,
+        app language, and the country set on the phone (not your location).</li>
+      <li><strong>App activity:</strong> when the app is first opened, when the blocker is switched on or
+        stopped by the phone, when a first block is saved, whether the free week has ended, and when screens
+        such as the Pro offer or rating request are shown.</li>
+      <li><strong>Once a day:</strong> the minutes FocusGuard counted as saved the day before, the number of
+        block groups, and whether the blocker is on. Not which apps you used or for how long.</li>
+      <li><strong>Apps you block:</strong> the package name (for example <code>com.instagram.android</code>) of
+        each app you add to a block, so popular apps can be added to the ready-made lists. Not your other apps.</li>
+      <li><strong>Crash reports:</strong> the type of error and the place in FocusGuard's code where it
+        happened, and when Android reports that the app stopped responding. No screen content or personal
+        data.</li>
+      <li><strong>Pro status:</strong> whether Pro is active, the plan (monthly, yearly or lifetime), its price
+        and currency, whether it is in a trial or set to renew, and a one-way hash of the Google Play order
+        number so a purchase is counted once. Never card or payment details.</li>
+      <li><strong>Answers you choose to give:</strong> if you stop a subscription, the reason you pick and any
+        text you add.</li>
+      <li><strong>Support messages:</strong> suggestions or problems you send from Settings, our replies, the
+        email address if you choose to add one, and your 👍/👎 rating of a reply.</li>
+    </ul>
+    <p>The server runs on <a href="https://vercel.com/legal/privacy-policy">Vercel</a> with a database by
+      <a href="https://neon.com/privacy-policy">Neon</a>, both in Frankfurt, Germany, and is reached only over
+      HTTPS. Only the developer can open it. Activity events and crash reports are deleted after 13 months; support messages are
+      kept while needed to help you. To delete everything linked to your phone, email us with the support code
+      shown under Settings › Suggestion or problem.</p>
+
+    <h2 id="purchases">5. Purchases</h2>
     <p>FocusGuard Pro is sold through Google Play Billing, including any free trial. Google processes payment;
-      we never see your card or payment details. The app only checks with Google Play whether Pro is active on
-      your Google account. See the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+      we never see your card or payment details. The app checks with Google Play whether Pro is active on
+      your Google account and reports the plan details listed in section 4. See the
+      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
 
-    <h2 id="sharing">5. Sharing and selling</h2>
-    <p>We do not sell, rent or share personal data, and we do not use third-party analytics, advertising or
-      crash-reporting SDKs.</p>
+    <h2 id="sharing">6. Sharing and selling</h2>
+    <p>We do not sell or rent personal data and do not use it for advertising. We do not use third-party
+      analytics, advertising or crash-reporting SDKs. The services that run FocusGuard's server (Vercel and
+      Neon) and the partner feature (Google Firebase) process data only on our behalf.</p>
 
-    <h2 id="security">6. Security</h2>
-    <p>Data in transit to Firebase and Google Play is encrypted (HTTPS). Strict-lock state is encrypted on the
-      device. Partner records can be read and written only by the two linked phones.</p>
+    <h2 id="security">7. Security</h2>
+    <p>Data in transit to FocusGuard's server, Firebase and Google Play is encrypted (HTTPS). Strict-lock state
+      is encrypted on the device. Partner records can be read and written only by the two linked phones. The
+      server's dashboard is protected by a password.</p>
 
-    <h2 id="choices">7. Your choices and deleting data</h2>
+    <h2 id="choices">8. Your choices and deleting data</h2>
     <ul>
       <li>Turn off any permission at any time in Android settings; the related feature stops working.</li>
       <li>Remove a partner link from the Partner tab to stop sharing and delete the shared records.</li>
       <li>Uninstall the app or clear its data to delete everything stored on the phone.</li>
-      <li>To ask about or delete any data, email us (section 10).</li>
+      <li>To ask about or delete any data, including what is on FocusGuard's server, email us with your support
+        code (section 11).</li>
     </ul>
 
-    <h2 id="children">8. Children</h2>
+    <h2 id="children">9. Children</h2>
     <p>FocusGuard can be used by a parent to look after a child's phone. It is not directed at children under
       13 and does not knowingly collect personal information from them beyond what the partner feature
-      described above needs, which is shared only with the linked parent's phone.</p>
+      described above needs, which is shared only with the linked parent's phone, and the anonymous
+      information in section 4.</p>
 
-    <h2 id="changes">9. Changes</h2>
+    <h2 id="changes">10. Changes</h2>
     <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
 
-    <h2 id="contact">10. Contact</h2>
+    <h2 id="contact">11. Contact</h2>
     <p>Email: <a href="mailto:dev.mahmoud.saad@gmail.com">dev.mahmoud.saad@gmail.com</a></p>
   </main>
 
   <section class="ar" lang="ar">
     <h2>ملخص سياسة الخصوصية</h2>
     <ul>
-      <li>الحجب يعمل كاملًا على هاتفك. لا يوجد حساب ولا إعلانات ولا تحليلات ولا تتبع، ولا نبيع بياناتك أو نشاركها.</li>
+      <li>الحجب يعمل كاملًا على هاتفك. لا يوجد حساب ولا إعلانات ولا أدوات تحليل أو تتبع من جهات خارجية، ولا نبيع بياناتك.</li>
+      <li>يرسل التطبيق إلى خادم FocusGuard الخاص بيانات استخدام مجهولة مرتبطة برقم عشوائي لا باسمك أو بريدك أو حساب Google: طراز الهاتف ونسخة Android والتطبيق واللغة والدولة، وأحداثًا مثل أول فتح وتشغيل الحجب، والدقائق الموفّرة يوميًا وعدد المجموعات، وأسماء حزم التطبيقات التي تضيفها إلى الحجب فقط، وتقارير الأعطال، وحالة Pro وخطته وسعره، وسبب الإلغاء إن اخترت ذكره.</li>
+      <li>رسائل الاقتراحات والمشكلات التي ترسلها من الإعدادات، والبريد إن أضفته، تُحفظ على الخادم نفسه للرد عليك. الخادم على Vercel وقاعدة بيانات Neon في فرانكفورت عبر HTTPS، وتُحذف سجلات الاستخدام بعد 13 شهرًا، ويمكنك طلب حذف كل شيء برمز الدعم.</li>
       <li>تُستخدم خدمة إمكانية الوصول لمعرفة التطبيق أو الموقع الظاهر وإغلاقه إذا حجبته، دون تسجيل أو إرسال محتوى الشاشة.</li>
       <li>ميزة الشريك اختيارية: عند ربط هاتفين برمز، يُرسَل إلى الشريك فقط اسم طراز الهاتف وقائمة التطبيقات والبطارية وحالة الحماية وأرقام اليوم والطلبات، عبر Firebase بدخول مجهول الهوية. إزالة الربط تحذف هذه السجلات.</li>
       <li>الاشتراك والفترة المجانية عبر Google Play، ولا نرى بيانات الدفع.</li>
