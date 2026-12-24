@@ -35,7 +35,7 @@
     <h1>Privacy Policy<span class="app-name">FocusGuard</span></h1>
     <div class="meta">
       <div><strong>Effective date:</strong> December 24, 2026</div>
-      <div><strong>Last updated:</strong> December 24, 2026 (usage statistics, crash reports and support messages added)</div>
+      <div><strong>Last updated:</strong> December 24, 2026 (usage statistics, crash reports and support messages added; the Google Play version no longer uses device admin)</div>
       <div><strong>App:</strong> FocusGuard (com.app.focusguard), published by Maeen Labs</div>
     </div>
   </header>
@@ -58,8 +58,8 @@
     <p>The following is stored only on your device and is never sent to us or anyone else:</p>
     <ul>
       <li>Your block groups: the apps, websites, words and schedules you choose, and their settings.</li>
-      <li>Usage numbers used for daily limits, reports and "time saved": how long apps were open and how many
-        times a blocked app was opened.</li>
+      <li>Usage numbers used for daily limits, reports and "time saved": how long each app was open and how many
+        times a blocked app was opened. Only one daily total, the minutes saved, is sent, as described in section 4.</li>
       <li>Strict-lock state, stored encrypted with a key kept in the Android Keystore.</li>
       <li>App settings such as language and theme.</li>
     </ul>
@@ -76,8 +76,9 @@
         the sending app is checked; notification content is not read, stored or sent.</td></tr>
       <tr><td>Display over other apps</td><td>To show the block screen.</td></tr>
       <tr><td>Notifications</td><td>For status, reminders and partner messages.</td></tr>
-      <tr><td>Device admin (optional)</td><td>Only to stop the app being uninstalled during a strict lock that you
-        start.</td></tr>
+      <tr><td>Device admin</td><td>Not used by the Google Play version. Strict lock works inside FocusGuard only:
+        it stops blocks being removed or loosened in the app, but it does not stop the app being switched off or
+        uninstalled.</td></tr>
       <tr><td>Camera (partner feature only)</td><td>To scan the pairing QR code. Images are read on the device and
         never saved or sent. You can type the code instead.</td></tr>
       <tr><td>Installed apps list</td><td>So you can pick apps to block. The list stays on your phone. Only the
@@ -187,6 +188,7 @@
       <li>يرسل التطبيق إلى خادم FocusGuard الخاص بيانات استخدام مجهولة مرتبطة برقم عشوائي لا باسمك أو بريدك أو حساب Google: طراز الهاتف ونسخة Android والتطبيق واللغة والدولة، وأحداثًا مثل أول فتح وتشغيل الحجب، والدقائق الموفّرة يوميًا وعدد المجموعات، وأسماء حزم التطبيقات التي تضيفها إلى الحجب فقط، وتقارير الأعطال، وحالة Pro وخطته وسعره، وسبب الإلغاء إن اخترت ذكره.</li>
       <li>رسائل الاقتراحات والمشكلات التي ترسلها من الإعدادات، والبريد إن أضفته، تُحفظ على الخادم نفسه للرد عليك. الخادم على Vercel وقاعدة بيانات Neon في فرانكفورت عبر HTTPS، وتُحذف سجلات الاستخدام بعد 13 شهرًا، ويمكنك طلب حذف كل شيء برمز الدعم.</li>
       <li>تُستخدم خدمة إمكانية الوصول لمعرفة التطبيق أو الموقع الظاهر وإغلاقه إذا حجبته، دون تسجيل أو إرسال محتوى الشاشة.</li>
+      <li>لا تستخدم نسخة Google Play صلاحية مسؤول الجهاز. يعمل القفل الصارم داخل التطبيق فقط، ولا يمنع إيقاف التطبيق أو إلغاء تثبيته.</li>
       <li>ميزة الشريك اختيارية: عند ربط هاتفين برمز، يُرسَل إلى الشريك فقط اسم طراز الهاتف وقائمة التطبيقات والبطارية وحالة الحماية وأرقام اليوم والطلبات، عبر Firebase بدخول مجهول الهوية. إزالة الربط تحذف هذه السجلات.</li>
       <li>الاشتراك والفترة المجانية عبر Google Play، ولا نرى بيانات الدفع.</li>
       <li>للتواصل: dev.mahmoud.saad@gmail.com</li>
