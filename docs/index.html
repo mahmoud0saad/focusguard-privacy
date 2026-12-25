@@ -1,201 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policy — FocusGuard</title>
-  <meta name="description" content="Privacy Policy for the FocusGuard app: what stays on your phone, what the optional partner feature sends, and your choices." />
+  <title>FocusGuard: block distracting apps, sites and Shorts</title>
+  <meta name="description" content="FocusGuard closes the apps, websites and short videos that pull you in. Strict lock, schedules, daily limits and an accountability partner. No account, no ads." />
+  <meta property="og:title" content="FocusGuard: App & Site Blocker" />
+  <meta property="og:description" content="Block distracting apps, sites and Shorts. Strict lock, schedules, daily limits, and a partner you trust." />
+  <meta property="og:image" content="img/og.jpg" />
+  <meta property="og:type" content="website" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="img/favicon.png" />
   <style>
-    :root { --bg:#f6f6fb; --card:#fff; --text:#1b1a2e; --muted:#5d5c75; --accent:#4a3fc9; --border:#e4e3ef; --soft:#efeefa; }
-    * { box-sizing: border-box; }
-    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.65; font-size:17px; }
-    .wrap { max-width:780px; margin:0 auto; padding:32px 20px 80px; }
-    header.doc, main, section.ar { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
-    h1 { font-size:28px; margin:0; }
-    .app-name { color:var(--accent); font-weight:700; margin-left:8px; }
-    .meta { color:var(--muted); font-size:14.5px; margin-top:10px; }
-    h2 { font-size:20px; margin:30px 0 10px; }
-    h3 { font-size:16.5px; margin:18px 0 6px; }
-    ul { padding-left:22px; } li { margin:6px 0; }
+    :root { --bg:#f6f5fc; --card:#fff; --text:#1b1a2e; --muted:#5d5c75; --accent:#4a3fc9; --accent2:#6a5bf0; --deep:#2b2580; --border:#e4e3ef; --soft:#efeefa; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif; line-height:1.6; font-size:17px; }
+    body[dir=rtl] { font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",Arial,sans-serif; }
     a { color:var(--accent); }
-    .muted { color:var(--muted); }
-    .box { background:var(--soft); border-radius:10px; padding:14px 18px; margin:14px 0; }
-    table { width:100%; border-collapse:collapse; margin:14px 0; font-size:15.5px; }
-    th, td { text-align:left; vertical-align:top; border:1px solid var(--border); padding:9px 11px; }
-    th { background:var(--soft); }
-    section.ar { direction:rtl; text-align:right; font-family:"Segoe UI",Tahoma,Arial,sans-serif; }
-    section.ar ul { padding-right:22px; padding-left:0; }
-    footer { color:var(--muted); font-size:13.5px; text-align:center; margin-top:28px; }
-    @media (max-width:520px) { body { font-size:16px; } main, header.doc, section.ar { padding:18px; } }
+    .wrap { max-width:1080px; margin:0 auto; padding:0 20px; }
+    nav { display:flex; align-items:center; justify-content:space-between; padding:18px 0; }
+    .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:19px; color:#fff; text-decoration:none; }
+    .brand img { width:36px; height:36px; border-radius:9px; }
+    .lang { background:rgba(255,255,255,.16); color:#fff; border:1px solid rgba(255,255,255,.35); border-radius:999px; padding:7px 16px; font:inherit; font-size:15px; cursor:pointer; }
+    .hero { background:linear-gradient(135deg,var(--accent2),var(--deep)); color:#fff; padding-bottom:64px; }
+    .hero-grid { display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center; padding-top:28px; }
+    h1 { font-size:46px; line-height:1.15; margin:0 0 16px; letter-spacing:-.5px; }
+    .lead { font-size:20px; opacity:.92; margin:0 0 28px; max-width:34em; }
+    .cta { display:inline-flex; align-items:center; gap:10px; background:#fff; color:var(--deep); text-decoration:none; font-weight:700; padding:15px 26px; border-radius:14px; font-size:18px; box-shadow:0 8px 24px rgba(0,0,0,.18); }
+    .cta svg { width:24px; height:24px; }
+    .cta:hover { transform:translateY(-1px); }
+    .note { font-size:14.5px; opacity:.85; margin-top:14px; }
+    .phone { justify-self:center; width:300px; max-width:80vw; height:auto; border-radius:28px; box-shadow:0 24px 60px rgba(0,0,0,.35); }
+    section { padding:64px 0 8px; }
+    h2 { font-size:32px; margin:0 0 10px; letter-spacing:-.3px; }
+    .sub { color:var(--muted); margin:0 0 30px; font-size:18px; }
+    .cards { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:22px; }
+    .card h3 { margin:10px 0 6px; font-size:18.5px; }
+    .card p { margin:0; color:var(--muted); font-size:16px; }
+    .ico { width:44px; height:44px; border-radius:12px; background:var(--soft); display:flex; align-items:center; justify-content:center; font-size:22px; }
+    .shots { gap:16px; overflow-x:auto; padding:6px 2px 18px; scroll-snap-type:x mandatory; }
+    .shots img { width:230px; height:auto; flex:none; border-radius:18px; scroll-snap-align:start; box-shadow:0 8px 22px rgba(43,37,128,.18); }
+    .split { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .plan { background:var(--card); border:1px solid var(--border); border-radius:18px; padding:24px; }
+    .plan.pro { border:2px solid var(--accent); }
+    .plan h3 { margin:8px 0 4px; font-size:21px; }
+    .plan ul { margin:12px 0 0; padding-inline-start:20px; color:var(--muted); }
+    .plan li { margin:6px 0; }
+    .tag { display:inline-block; background:var(--soft); color:var(--accent); font-weight:600; font-size:14px; border-radius:999px; padding:3px 12px; }
+    details { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:16px 20px; margin-bottom:12px; }
+    summary { font-weight:600; cursor:pointer; }
+    details p { color:var(--muted); margin:10px 0 0; }
+    .final { text-align:center; background:linear-gradient(135deg,var(--accent2),var(--deep)); color:#fff; border-radius:24px; padding:48px 24px; margin:64px 0 0; }
+    .final .sub { color:#fff; opacity:.9; }
+    footer { color:var(--muted); font-size:14.5px; text-align:center; padding:36px 0 48px; }
+    /* One language shows at a time; the script sets dir on <body>. */
+    .ar { display:none !important; }
+    body[dir=rtl] .en { display:none !important; }
+    body[dir=rtl] span.ar { display:inline !important; }
+    body[dir=rtl] img.ar { display:block !important; }
+    body[dir=rtl] div.ar.shots, div.en.shots { display:flex !important; }
+    body[dir=rtl] div.en.shots { display:none !important; }
+    @media (max-width:860px) {
+      .hero-grid { grid-template-columns:1fr; text-align:center; }
+      .lead { margin-left:auto; margin-right:auto; }
+      h1 { font-size:36px; }
+      .cards { grid-template-columns:1fr 1fr; }
+      .split { grid-template-columns:1fr; }
+    }
+    @media (max-width:560px) { .cards { grid-template-columns:1fr; } h1 { font-size:31px; } .lead { font-size:18px; } }
   </style>
 </head>
-<body>
-<div class="wrap">
-  <header class="doc">
-    <h1>Privacy Policy<span class="app-name">FocusGuard</span></h1>
-    <div class="meta">
-      <div><strong>Effective date:</strong> December 24, 2026</div>
-      <div><strong>Last updated:</strong> December 24, 2026 (usage statistics, crash reports and support messages added; the Google Play version no longer uses device admin)</div>
-      <div><strong>App:</strong> FocusGuard (com.app.focusguard), published by Maeen Labs</div>
+<body dir="ltr">
+<header class="hero">
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="#"><img src="img/icon-192.png" alt="" />FocusGuard</a>
+      <button class="lang" id="lang" type="button">العربية</button>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1><span class="en">Take your time back from your phone</span><span class="ar">استعد وقتك من هاتفك</span></h1>
+        <p class="lead">
+          <span class="en">FocusGuard closes the apps, websites and short videos that pull you in, the moment they open. Set it once, and it keeps you on track.</span>
+          <span class="ar">يغلق حارس التركيز التطبيقات والمواقع والمقاطع القصيرة التي تشتتك لحظة فتحها. اضبطه مرة واحدة، وهو يُبقيك على المسار.</span>
+        </p>
+        <a class="cta" href="https://play.google.com/store/apps/details?id=com.app.focusguard&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dhero">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4a3fc9" d="M4 2.5v19c0 .4.4.6.7.4l16.1-9.5c.3-.2.3-.6 0-.8L4.7 2.1c-.3-.2-.7 0-.7.4z"/></svg>
+          <span class="en">Get it on Google Play</span><span class="ar">احصل عليه من Google Play</span>
+        </a>
+        <p class="note"><span class="en">Free to start · a free week of Pro · no account, no ads</span><span class="ar">مجاني للبدء · أسبوع Pro مجاني · بلا حساب وبلا إعلانات</span></p>
+      </div>
+      <img class="phone en" src="img/play-1.webp" alt="FocusGuard home screen with YouTube blocked" width="540" height="960" />
+      <img class="phone ar" src="img/play-ar-1.webp" alt="الشاشة الرئيسية لحارس التركيز ويوتيوب محجوب" width="540" height="960" />
     </div>
-  </header>
+  </div>
+</header>
 
-  <main>
-    <p>FocusGuard blocks apps, websites and short videos (Shorts, Reels, Spotlight) that you choose, so you can
-      spend less time on your phone. This policy explains what the app reads, what it keeps, what it sends and
-      the choices you have.</p>
-
-    <div class="box">
-      <strong>In short:</strong> blocking works entirely on your phone. FocusGuard has no account, no ads and no
-      third-party analytics or tracking, and it does not sell your data. The app sends a small amount of
-      anonymous usage, crash and purchase information to FocusGuard's own server, tied to a random ID and
-      not to your name, email or Google account, so we can see how the app is used and fix problems (section 4).
-      Support messages you write go to the same server. Other data leaves your phone only if you link it with a
-      partner's phone, and then only to that partner. Purchases go through Google Play.
+<main class="wrap">
+  <section>
+    <h2><span class="en">Block what distracts you, keep what you need</span><span class="ar">احجب ما يشتتك واترك ما تحتاجه</span></h2>
+    <p class="sub"><span class="en">Every block is one simple choice: what, when, and how strict.</span><span class="ar">كل حجب اختيار بسيط: ماذا، ومتى، وبأي شدة.</span></p>
+    <div class="cards">
+      <div class="card"><div class="ico">📱</div>
+        <h3><span class="en">Apps and websites</span><span class="ar">التطبيقات والمواقع</span></h3>
+        <p><span class="en">Social media, games, shopping, any app. Websites in your browser, alone or in ready groups.</span><span class="ar">التواصل الاجتماعي والألعاب والتسوق وأي تطبيق، والمواقع في المتصفح وحدها أو في مجموعات جاهزة.</span></p></div>
+      <div class="card"><div class="ico">🎬</div>
+        <h3><span class="en">Only the short videos</span><span class="ar">المقاطع القصيرة فقط</span></h3>
+        <p><span class="en">Block YouTube Shorts, Instagram Reels and Snapchat Spotlight while the rest of the app keeps working.</span><span class="ar">احجب Shorts في يوتيوب وReels في إنستغرام وSpotlight في سناب شات، ويبقى باقي التطبيق يعمل.</span></p></div>
+      <div class="card"><div class="ico">🔒</div>
+        <h3><span class="en">Strict lock</span><span class="ar">القفل الصارم</span></h3>
+        <p><span class="en">A block you can't undo in FocusGuard until the timer ends. For the days you need it most.</span><span class="ar">حجب لا يمكنك إلغاؤه من حارس التركيز حتى ينتهي الوقت، للأيام التي تحتاجه فيها أكثر.</span></p></div>
+      <div class="card"><div class="ico">⏰</div>
+        <h3><span class="en">Schedules and daily limits</span><span class="ar">مواعيد وحدود يومية</span></h3>
+        <p><span class="en">Always, for a while, at set times each week, or once your daily minutes run out.</span><span class="ar">دائمًا، أو لفترة، أو في أوقات محددة كل أسبوع، أو بعد أن تنفد دقائقك اليومية.</span></p></div>
+      <div class="card"><div class="ico">✅</div>
+        <h3><span class="en">Allow-only mode</span><span class="ar">اختر المسموح</span></h3>
+        <p><span class="en">Pick the few apps you need, like calls and maps, and block everything else.</span><span class="ar">اختر التطبيقات القليلة التي تحتاجها، كالمكالمات والخرائط، واحجب كل ما سواها.</span></p></div>
+      <div class="card"><div class="ico">📊</div>
+        <h3><span class="en">See the time you save</span><span class="ar">اعرف الوقت الذي توفره</span></h3>
+        <p><span class="en">How many times FocusGuard stopped you, your screen time, and time saved against your usual use.</span><span class="ar">كم مرة أوقفك حارس التركيز، ووقت الشاشة، والوقت الذي وفرته مقارنة باستخدامك المعتاد.</span></p></div>
     </div>
-
-    <h2 id="device">1. What stays on your phone</h2>
-    <p>The following is stored only on your device and is never sent to us or anyone else:</p>
-    <ul>
-      <li>Your block groups: the apps, websites, words and schedules you choose, and their settings.</li>
-      <li>Usage numbers used for daily limits, reports and "time saved": how long each app was open and how many
-        times a blocked app was opened. Only one daily total, the minutes saved, is sent, as described in section 4.</li>
-      <li>Strict-lock state, stored encrypted with a key kept in the Android Keystore.</li>
-      <li>App settings such as language and theme.</li>
-    </ul>
-    <p>Uninstalling the app or clearing its data deletes all of this.</p>
-
-    <h2 id="permissions">2. Permissions and why they are needed</h2>
-    <table>
-      <tr><th>Permission</th><th>Why</th></tr>
-      <tr><td>Accessibility service</td><td>To see which app or website is on screen and close it if you blocked
-        it, and to recognise short-video players. Screen content is read on the device only to make this
-        decision; it is not recorded, stored or sent anywhere.</td></tr>
-      <tr><td>Usage access</td><td>For daily time limits, the weekly report and time saved. Stays on the device.</td></tr>
-      <tr><td>Notification access (optional)</td><td>To hide notifications from apps while they are blocked. Only
-        the sending app is checked; notification content is not read, stored or sent.</td></tr>
-      <tr><td>Display over other apps</td><td>To show the block screen.</td></tr>
-      <tr><td>Notifications</td><td>For status, reminders and partner messages.</td></tr>
-      <tr><td>Device admin</td><td>Not used by the Google Play version. Strict lock works inside FocusGuard only:
-        it stops blocks being removed or loosened in the app, but it does not stop the app being switched off or
-        uninstalled.</td></tr>
-      <tr><td>Camera (partner feature only)</td><td>To scan the pairing QR code. Images are read on the device and
-        never saved or sent. You can type the code instead.</td></tr>
-      <tr><td>Installed apps list</td><td>So you can pick apps to block. The list stays on your phone. Only the
-        package names of apps you add to a block are sent to FocusGuard's server (section 4), and the full list
-        goes to a partner only if you link one (section 3).</td></tr>
-      <tr><td>Internet</td><td>For the partner feature, Google Play purchases, and the usage statistics,
-        crash reports and support messages described in section 4.</td></tr>
-    </table>
-
-    <h2 id="partner">3. The optional partner feature</h2>
-    <p>You can link your phone with someone you trust (for example a parent, a friend, or your own second phone).
-      Nothing is sent unless both phones link on purpose with a one-time 4-digit code and a matching check
-      number. To pass information between linked phones, FocusGuard uses Google Firebase (Cloud Firestore) with
-      anonymous sign-in: no name, email or phone number is asked for.</p>
-    <h3>What the looked-after phone sends to its partner</h3>
-    <ul>
-      <li>The phone's model name (for example "Samsung Galaxy A54"), or a name the partner gives it.</li>
-      <li>The list of installed apps (name and package), so the partner can choose what to block.</li>
-      <li>Whether protection is on, the battery level, the app version, and when a strict lock or break ends.</li>
-      <li>Today's totals: screen time, and how many times blocked apps were opened, for up to 12 apps.</li>
-      <li>Requests you send (for example "unblock this app for 15 minutes") with an optional short note.</li>
-    </ul>
-    <h3>What the partner's phone sends</h3>
-    <ul>
-      <li>The blocks, schedules, strict locks and breaks it sets, answers to requests, and an optional short message.</li>
-    </ul>
-    <p>This information is visible only to the two linked phones; Firestore security rules stop anyone else from
-      reading it. It is not used for advertising or analytics. Removing the link deletes the shared records
-      (pair, device report, policies and requests) from Firebase. Pairing codes expire after a few minutes.
-      Google's handling of Firebase data is described in the
-      <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
-
-    <h2 id="server">4. Usage statistics, crash reports and support messages</h2>
-    <p>To learn how FocusGuard is used, fix crashes and answer support messages, the app sends the following
-      to FocusGuard's own server. It is linked to a random ID the app creates when it is installed (for example
-      <code>fg-3f2c…</code>) and to a short support code shown in the app; it is not linked to your name, email,
-      phone number, Google account or advertising ID.</p>
-    <ul>
-      <li><strong>Device and app information:</strong> phone maker and model, Android version, app version,
-        app language, and the country set on the phone (not your location).</li>
-      <li><strong>App activity:</strong> when the app is first opened, when the blocker is switched on or
-        stopped by the phone, when a first block is saved, whether the free week has ended, and when screens
-        such as the Pro offer or rating request are shown.</li>
-      <li><strong>Once a day:</strong> the minutes FocusGuard counted as saved the day before, the number of
-        block groups, and whether the blocker is on. Not which apps you used or for how long.</li>
-      <li><strong>Apps you block:</strong> the package name (for example <code>com.instagram.android</code>) of
-        each app you add to a block, so popular apps can be added to the ready-made lists. Not your other apps.</li>
-      <li><strong>Crash reports:</strong> the type of error and the place in FocusGuard's code where it
-        happened, and when Android reports that the app stopped responding. No screen content or personal
-        data.</li>
-      <li><strong>Pro status:</strong> whether Pro is active, the plan (monthly, yearly or lifetime), its price
-        and currency, whether it is in a trial or set to renew, and a one-way hash of the Google Play order
-        number so a purchase is counted once. Never card or payment details.</li>
-      <li><strong>Answers you choose to give:</strong> if you stop a subscription, the reason you pick and any
-        text you add.</li>
-      <li><strong>Support messages:</strong> suggestions or problems you send from Settings, our replies, the
-        email address if you choose to add one, and your 👍/👎 rating of a reply.</li>
-    </ul>
-    <p>The server runs on <a href="https://vercel.com/legal/privacy-policy">Vercel</a> with a database by
-      <a href="https://neon.com/privacy-policy">Neon</a>, both in Frankfurt, Germany, and is reached only over
-      HTTPS. Only the developer can open it. Activity events and crash reports are deleted after 13 months; support messages are
-      kept while needed to help you. To delete everything linked to your phone, email us with the support code
-      shown under Settings › Suggestion or problem.</p>
-
-    <h2 id="purchases">5. Purchases</h2>
-    <p>FocusGuard Pro is sold through Google Play Billing, including any free trial. Google processes payment;
-      we never see your card or payment details. The app checks with Google Play whether Pro is active on
-      your Google account and reports the plan details listed in section 4. See the
-      <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
-
-    <h2 id="sharing">6. Sharing and selling</h2>
-    <p>We do not sell or rent personal data and do not use it for advertising. We do not use third-party
-      analytics, advertising or crash-reporting SDKs. The services that run FocusGuard's server (Vercel and
-      Neon) and the partner feature (Google Firebase) process data only on our behalf.</p>
-
-    <h2 id="security">7. Security</h2>
-    <p>Data in transit to FocusGuard's server, Firebase and Google Play is encrypted (HTTPS). Strict-lock state
-      is encrypted on the device. Partner records can be read and written only by the two linked phones. The
-      server's dashboard is protected by a password.</p>
-
-    <h2 id="choices">8. Your choices and deleting data</h2>
-    <ul>
-      <li>Turn off any permission at any time in Android settings; the related feature stops working.</li>
-      <li>Remove a partner link from the Partner tab to stop sharing and delete the shared records.</li>
-      <li>Uninstall the app or clear its data to delete everything stored on the phone.</li>
-      <li>To ask about or delete any data, including what is on FocusGuard's server, email us with your support
-        code (section 11).</li>
-    </ul>
-
-    <h2 id="children">9. Children</h2>
-    <p>FocusGuard can be used by a parent to look after a child's phone. It is not directed at children under
-      13 and does not knowingly collect personal information from them beyond what the partner feature
-      described above needs, which is shared only with the linked parent's phone, and the anonymous
-      information in section 4.</p>
-
-    <h2 id="changes">10. Changes</h2>
-    <p>If this policy changes, the new version will be posted on this page with a new "Last updated" date.</p>
-
-    <h2 id="contact">11. Contact</h2>
-    <p>Email: <a href="mailto:dev.mahmoud.saad@gmail.com">dev.mahmoud.saad@gmail.com</a></p>
-  </main>
-
-  <section class="ar" lang="ar">
-    <h2>ملخص سياسة الخصوصية</h2>
-    <ul>
-      <li>الحجب يعمل كاملًا على هاتفك. لا يوجد حساب ولا إعلانات ولا أدوات تحليل أو تتبع من جهات خارجية، ولا نبيع بياناتك.</li>
-      <li>يرسل التطبيق إلى خادم FocusGuard الخاص بيانات استخدام مجهولة مرتبطة برقم عشوائي لا باسمك أو بريدك أو حساب Google: طراز الهاتف ونسخة Android والتطبيق واللغة والدولة، وأحداثًا مثل أول فتح وتشغيل الحجب، والدقائق الموفّرة يوميًا وعدد المجموعات، وأسماء حزم التطبيقات التي تضيفها إلى الحجب فقط، وتقارير الأعطال، وحالة Pro وخطته وسعره، وسبب الإلغاء إن اخترت ذكره.</li>
-      <li>رسائل الاقتراحات والمشكلات التي ترسلها من الإعدادات، والبريد إن أضفته، تُحفظ على الخادم نفسه للرد عليك. الخادم على Vercel وقاعدة بيانات Neon في فرانكفورت عبر HTTPS، وتُحذف سجلات الاستخدام بعد 13 شهرًا، ويمكنك طلب حذف كل شيء برمز الدعم.</li>
-      <li>تُستخدم خدمة إمكانية الوصول لمعرفة التطبيق أو الموقع الظاهر وإغلاقه إذا حجبته، دون تسجيل أو إرسال محتوى الشاشة.</li>
-      <li>لا تستخدم نسخة Google Play صلاحية مسؤول الجهاز. يعمل القفل الصارم داخل التطبيق فقط، ولا يمنع إيقاف التطبيق أو إلغاء تثبيته.</li>
-      <li>ميزة الشريك اختيارية: عند ربط هاتفين برمز، يُرسَل إلى الشريك فقط اسم طراز الهاتف وقائمة التطبيقات والبطارية وحالة الحماية وأرقام اليوم والطلبات، عبر Firebase بدخول مجهول الهوية. إزالة الربط تحذف هذه السجلات.</li>
-      <li>الاشتراك والفترة المجانية عبر Google Play، ولا نرى بيانات الدفع.</li>
-      <li>للتواصل: dev.mahmoud.saad@gmail.com</li>
-    </ul>
   </section>
 
-  <footer>© 2026 Maeen Labs · FocusGuard</footer>
-</div>
+  <section>
+    <h2><span class="en">A partner you trust</span><span class="ar">شريك تثق به</span></h2>
+    <p class="sub"><span class="en">Link your phone with a parent, a friend or your own second phone. They set the blocks, and you send a request when you need an app for a few minutes. Linking needs a one-time code on both phones, and what is shared is seen only by those two phones.</span><span class="ar">اربط هاتفك بأحد والديك أو صديق أو هاتفك الثاني. هو يضبط الحجب، وأنت ترسل طلبًا حين تحتاج تطبيقًا لبضع دقائق. يحتاج الربط إلى رمز لمرة واحدة على الهاتفين، ولا يرى ما يُشارَك إلا هذان الهاتفان.</span></p>
+    <div class="shots en">
+      <img src="img/play-1.webp" alt="Home" loading="lazy" width="540" height="960" /><img src="img/play-2.webp" alt="Block an app or site" loading="lazy" width="540" height="960" /><img src="img/play-3.webp" alt="Report" loading="lazy" width="540" height="960" /><img src="img/play-4.webp" alt="Partner" loading="lazy" width="540" height="960" />
+    </div>
+    <div class="shots ar">
+      <img src="img/play-ar-1.webp" alt="الرئيسية" loading="lazy" width="540" height="960" /><img src="img/play-ar-2.webp" alt="احجب تطبيقًا أو موقعًا" loading="lazy" width="540" height="960" /><img src="img/play-ar-3.webp" alt="التقرير" loading="lazy" width="540" height="960" /><img src="img/play-ar-4.webp" alt="الشريك" loading="lazy" width="540" height="960" />
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="en">Free, or Pro</span><span class="ar">مجاني أو Pro</span></h2>
+    <p class="sub"><span class="en">New users get a free week of Pro inside the app, with no subscription and nothing to pay.</span><span class="ar">يحصل المستخدم الجديد على أسبوع Pro مجاني داخل التطبيق، دون اشتراك ودون دفع.</span></p>
+    <div class="split">
+      <div class="plan">
+        <span class="tag"><span class="en">Free</span><span class="ar">مجاني</span></span>
+        <h3><span class="en">The essentials</span><span class="ar">الأساسيات</span></h3>
+        <ul>
+          <li><span class="en">Up to 3 apps and 3 websites</span><span class="ar">حتى 3 تطبيقات و3 مواقع</span></li>
+          <li><span class="en">Short-video blocking</span><span class="ar">حجب المقاطع القصيرة</span></li>
+          <li><span class="en">Screen time and the weekly report</span><span class="ar">وقت الشاشة والتقرير الأسبوعي</span></li>
+        </ul>
+      </div>
+      <div class="plan pro">
+        <span class="tag">Pro</span>
+        <h3><span class="en">Everything</span><span class="ar">كل شيء</span></h3>
+        <ul>
+          <li><span class="en">Unlimited apps and websites</span><span class="ar">تطبيقات ومواقع بلا حد</span></li>
+          <li><span class="en">Strict lock, focus sessions and sleep mode</span><span class="ar">القفل الصارم وجلسات التركيز ووضع النوم</span></li>
+          <li><span class="en">Daily limits, weekly times, word blocking, allow-only mode</span><span class="ar">حدود يومية وأوقات أسبوعية وحجب الكلمات واختر المسموح</span></li>
+          <li><span class="en">Look after another phone as its partner</span><span class="ar">متابعة هاتف آخر بصفتك شريكه</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="en">Questions</span><span class="ar">أسئلة</span></h2>
+    <details><summary><span class="en">Does FocusGuard read my messages or record my screen?</span><span class="ar">هل يقرأ حارس التركيز رسائلي أو يسجّل شاشتي؟</span></summary>
+      <p><span class="en">No. It uses Android's Accessibility service only to know which app, website or short-video screen is open, so it can show the block screen. It does not read messages, passwords or what you type. What it sees is checked on your phone.</span><span class="ar">لا. يستخدم خدمة إمكانية الوصول في أندرويد فقط ليعرف التطبيق أو الموقع أو شاشة المقاطع القصيرة المفتوحة، فيعرض شاشة الحجب. لا يقرأ الرسائل ولا كلمات المرور ولا ما تكتبه، ويُفحص ما يراه على هاتفك.</span></p></details>
+    <details><summary><span class="en">Do I need an account?</span><span class="ar">هل أحتاج إلى حساب؟</span></summary>
+      <p><span class="en">No account, no ads and no third-party analytics. The app sends anonymous statistics and crash reports to FocusGuard's own server, with no name or account.</span><span class="ar">لا حساب ولا إعلانات ولا أدوات تحليل من أطراف أخرى. يرسل التطبيق إحصاءات مجهولة وتقارير أعطال إلى خادم حارس التركيز، دون اسم أو حساب.</span></p></details>
+    <details><summary><span class="en">Does my partner need to pay?</span><span class="ar">هل يحتاج شريكي إلى الدفع؟</span></summary>
+      <p><span class="en">Looking after a phone is a Pro feature. The phone being looked after needs no subscription.</span><span class="ar">متابعة هاتف ميزة في Pro، أما الهاتف الذي يُتابَع فلا يحتاج إلى اشتراك.</span></p></details>
+    <details><summary><span class="en">Which languages?</span><span class="ar">ما اللغات المتاحة؟</span></summary>
+      <p><span class="en">16, including Arabic, English, French, German, Spanish, Turkish, Urdu, Hindi and Indonesian.</span><span class="ar">16 لغة، منها العربية والإنجليزية والفرنسية والألمانية والإسبانية والتركية والأردية والهندية والإندونيسية.</span></p></details>
+  </section>
+
+  <div class="final">
+    <h2><span class="en">Start today, free</span><span class="ar">ابدأ اليوم مجانًا</span></h2>
+    <p class="sub"><span class="en">Set your first block in under a minute.</span><span class="ar">اضبط أول حجب في أقل من دقيقة.</span></p>
+    <a class="cta" href="https://play.google.com/store/apps/details?id=com.app.focusguard&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dfooter">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#4a3fc9" d="M4 2.5v19c0 .4.4.6.7.4l16.1-9.5c.3-.2.3-.6 0-.8L4.7 2.1c-.3-.2-.7 0-.7.4z"/></svg>
+      <span class="en">Get it on Google Play</span><span class="ar">احصل عليه من Google Play</span>
+    </a>
+  </div>
+</main>
+
+<footer>
+  <div>© 2026 Maeen Labs · FocusGuard</div>
+  <div style="margin-top:8px"><a href="privacy-policy.html"><span class="en">Privacy policy</span><span class="ar">سياسة الخصوصية</span></a></div>
+</footer>
+
+<script>
+  (function () {
+    var q = new URLSearchParams(location.search).get('lang');
+    var saved = null; try { saved = localStorage.getItem('fg-lang'); } catch (e) {}
+    var lang = q || saved || ((navigator.language || '').toLowerCase().indexOf('ar') === 0 ? 'ar' : 'en');
+    var btn = document.getElementById('lang');
+    function apply(l) {
+      var ar = l === 'ar';
+      document.documentElement.lang = ar ? 'ar' : 'en';
+      document.documentElement.dir = ar ? 'rtl' : 'ltr';
+      document.body.dir = ar ? 'rtl' : 'ltr';
+      btn.textContent = ar ? 'English' : 'العربية';
+      document.title = ar ? 'حارس التركيز: احجب التطبيقات والمواقع والمقاطع القصيرة' : 'FocusGuard: block distracting apps, sites and Shorts';
+      lang = l;
+    }
+    btn.addEventListener('click', function () { var n = lang === 'ar' ? 'en' : 'ar'; apply(n); try { localStorage.setItem('fg-lang', n); } catch (e) {} });
+    apply(lang === 'ar' ? 'ar' : 'en');
+  })();
+</script>
 </body>
 </html>
